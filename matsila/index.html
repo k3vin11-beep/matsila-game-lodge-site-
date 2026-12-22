@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mmatsila Game Lodge</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="#top">Mmatsila Game Lodge</a>
+  <div><a href="#wildlife">Wildlife</a><a href="#find">Find us</a><a href="#book">Book</a></div>
+</nav>
+
+<header id="top">
+  <div id="sun"></div>
+  <h1 id="greeting">Wake up in the bush</h1>
+  <p>16 chalets in the Vhembe bushveld, Limpopo.</p>
+  <a class="btn" href="#book">Plan your stay</a>
+</header>
+
+<main>
+  <section id="wildlife">
+    <h2>Who you might meet</h2>
+    <div id="animals" class="chips"></div>
+    <p id="fact" aria-live="polite"></p>
+  </section>
+
+  <section id="find">
+    <h2>Find us</h2>
+    <p>Matsila Nature Reserve. About 2 hours (140 km) from Polokwane.</p>
+    <iframe title="Map with a pin on the lodge" loading="lazy"
+      src="https://www.google.com/maps?q=-23.200735,30.272865&z=13&output=embed"></iframe>
+    <a class="btn" target="_blank" rel="noopener"
+      href="https://www.google.com/maps/dir/?api=1&destination=-23.200735,30.272865">Get directions</a>
+  </section>
+
+  <section id="book">
+    <h2>Ask about a stay</h2>
+    <form id="form">
+      <label>Your name <input id="name" required></label>
+      <label>Check in <input id="in" type="date" required></label>
+      <label>Check out <input id="out" type="date" required></label>
+      <label>Guests <input id="guests" type="number" min="1" value="2" required></label>
+      <button class="btn">Email the lodge</button>
+      <p id="msg" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer>Call <a href="tel:+27817502813">081 750 2813</a> or email <a href="mailto:Stay@matsila.co.za">Stay@matsila.co.za</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
